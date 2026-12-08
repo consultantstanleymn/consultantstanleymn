@@ -12,4 +12,4 @@ Merged pull requests only.
 |---|---|---|
 | [yukinarit/pyserde](https://github.com/yukinarit/pyserde) | [#849](https://github.com/yukinarit/pyserde/pull/849) | Type check serde/numpy.py with pyright and mypy |
 
-Pull requests sent: 7. Merged: 1.
+Pull requests sent: 8. Merged: 1.
